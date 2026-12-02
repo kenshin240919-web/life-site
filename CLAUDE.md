@@ -3,7 +3,7 @@
 이 폴더는 https://life.guidejung.com 의 소스입니다. 세금·금융, 시즌 행사, 살림·요리, 쇼핑, 여행, 앱 사용법을 게시판형 목록으로 보여 주는 정적 사이트입니다. guideruri.com(`D:\guidejung\key\digital-guide-site`)과 같은 방식으로 운영합니다.
 
 ## 매일 자동 발행
-- Claude 데스크톱 앱 예약 작업 **`life-daily-post`**(10·14·19시, 회당 2편)가 글을 쓰고 발행합니다. 지시문 원본: `scheduled-task.md`.
+- Claude 데스크톱 앱 예약 작업 **`life-daily-post`**(월·수·금 10시, 회당 1편 — 12/2부터 품질 우선)가 글을 쓰고 발행합니다. 지시문 원본: `scheduled-task.md`.
 - 키워드: `python D:\guidejung\key\daily_keywords.py --profile life --skip-if-done` → `D:\guidejung\key\reports\life\날짜.json`의 `top`을 위에서부터. 쓴 키워드와 건너뛴 키워드는 `--profile life --written 키워드`로 기록합니다.
 
 ## 구조와 배포
